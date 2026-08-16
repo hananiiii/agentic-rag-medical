@@ -34,7 +34,7 @@ START → Router → (Retrieve_QnA | Retrieve_Device | Web_Search)
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/agentic-rag-medical.git
+git clone https://github.com/hananiiii/agentic-rag-medical.git
 cd agentic-rag-medical
 ```
 
