@@ -1,0 +1,13 @@
+pandas
+numpy
+langchain_community
+langchain-tavily
+langchain-core
+langgraph
+seaborn
+python-dotenv
+openai
+sentence-transformers
+chromadb
+scikit-learn
+ipywidgets
